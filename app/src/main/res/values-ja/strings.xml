@@ -61,6 +61,10 @@
     <!-- GadgetService notification; voice calls -->
     <string name="notif_channel">Muse Gadget Everywhere</string>
     <string name="notif_in_call">Muse と通話中</string>
+    <string name="settings_display">表示カード</string>
+    <string name="settings_display_help">他のアプリの上にコンパクトなコーナーオーバーレイとして Muse カードを表示します（「他のアプリの上に重ねて表示」権限が必要です）。タイムアウトが指定されていないカードを自動で隠すこともできます。</string>
+    <string name="card_overlay">カードを隅のフローティングオーバーレイで表示</string>
+    <string name="card_default_ttl">カードを自動で隠す秒数（任意、0 で無効）</string>
     <string name="settings_calls">音声通話</string>
     <string name="settings_calls_help">全二重にすると、Muse が話している最中でもこちらの声を聞き取れます。ヘッドホンを使用してください。使用しないと、Muse が自分の声を拾うことがあります。</string>
     <string name="call_full_duplex">全二重（ヘッドホンを使用）</string>
@@ -121,6 +125,7 @@
     <!-- SettingsActivity: saving -->
     <string name="save_settings">設定を保存</string>
     <string name="invalid_port">ポートは 1～65535 の範囲で入力してください。</string>
+    <string name="invalid_card_ttl">自動で隠す時間は 0～86400 秒の範囲で入力してください。</string>
     <string name="settings_saved">保存しました。設定を反映するには、サービスをもう一度開始してください。</string>
     <string name="settings_saved_unchanged">保存しました。</string>
 
@@ -132,6 +137,7 @@
     <string name="service_stopped">サービスは停止しています</string>
     <string name="service_connecting">Muse に接続しています…</string>
     <string name="close_screen">閉じる</string>
+    <string name="expand_screen">拡大</string>
 
     <!-- VoiceActivity -->
     <string name="voice_title">デバイスに話しかける</string>

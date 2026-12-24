@@ -100,6 +100,11 @@
     <!-- GadgetService notification. -->
     <string name="notif_channel">Muse Gadget Everywhere</string>
     <string name="notif_in_call">On a call with Muse</string>
+    <!-- SettingsActivity: the Display section. -->
+    <string name="settings_display">Display cards</string>
+    <string name="settings_display_help">Show Muse cards in a compact corner overlay over other apps (requires Display over other apps), and optionally auto-hide cards that do not include a timeout.</string>
+    <string name="card_overlay">Show cards as floating corner overlay</string>
+    <string name="card_default_ttl">Auto-hide cards after N seconds (optional, 0 disables)</string>
     <!-- SettingsActivity: the Voice calls section. -->
     <string name="settings_calls">Voice calls</string>
     <string name="settings_calls_help">Full duplex lets Muse hear you while it speaks. Use headphones, or Muse may hear itself.</string>
@@ -173,6 +178,7 @@
     <!-- short: button label -->
     <string name="save_settings">Save settings</string>
     <string name="invalid_port">Port must be 1–65535.</string>
+    <string name="invalid_card_ttl">Auto-hide timeout must be 0–86400 seconds.</string>
     <string name="settings_saved">Saved. Start the service again to apply settings.</string>
     <string name="settings_saved_unchanged">Saved.</string>
     <!-- GadgetService: messages and notification text about the state of the service. -->
@@ -185,6 +191,8 @@
     <!-- A card shown over the whole screen. -->
     <!-- short: button label -->
     <string name="close_screen">Close</string>
+    <!-- Opens a compact floating card full screen. short: button label -->
+    <string name="expand_screen">Expand</string>
     <!-- VoiceActivity, "Speak to your device": speech recognition. The title is also the button that opens it. -->
     <!-- short: button label -->
     <string name="voice_title">Speak to your device</string>

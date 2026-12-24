@@ -27,7 +27,8 @@ class DisplayActivity : Activity(), MuseScreen {
         val local = intent.getBooleanExtra(EXTRA_LOCAL, false)
         val bridge = if (local) null else DeviceBridge.current ?: return finish()
         val request = try { JSONObject(intent.getStringExtra("request") ?: "{}") } catch (_: Exception) { return finish() }
-        // What this window showed before is replaced, not hidden: nobody else has taken over.
+        // Close any previous overlay before this activity takes over the screen.
+        bridge?.museScreen?.get()?.let { if (it !== this) it.closeMuseScreen() }
         bridge?.museScreen?.clear()
         panel?.release()
         panel = null
@@ -43,7 +44,8 @@ class DisplayActivity : Activity(), MuseScreen {
             return
         }
         window.setBackgroundDrawableResource(R.color.bg)
-        val card = CardPanel(this, request, this, local) { finish() }
+        val defaultTtl = if (local || request.optBoolean("expanded", false)) null else CardOverlay.defaultTtlSeconds(this)
+        val card = CardPanel(this, request, this, local, defaultTtlSeconds = defaultTtl) { finish() }
         panel = card
         setContentView(card.root)
         card.open()
