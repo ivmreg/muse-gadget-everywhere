@@ -1,0 +1,115 @@
+name: fork-release
+
+on:
+  push:
+    branches: [personal/tablet]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Policy, docs, translations, and script tests
+        run: |
+          python3 scripts/check_public.py
+          python3 scripts/check_docs.py
+          python3 scripts/check_translations.py
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+
+      - name: Python overlay and SDK tests
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libopus0
+          python3.11 -m pip install -q pytest==8.3.4 cryptography==42.0.8 websockets==17.2 paho-mqtt==2.1.0
+          python3.11 -m pip install -q --no-deps ./vendor/muse-gadget-sdk/linux
+          PYTHONPATH=app/src/main/python:vendor/muse-gadget-sdk/linux/src \
+            python3.11 -m pytest app/src/main/python/androidtv/tests/ vendor/muse-gadget-sdk/linux/tests/ -q
+
+  build-modern-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Android SDK
+        run: |
+          echo "ANDROID_HOME=/usr/local/lib/android/sdk" >> $GITHUB_ENV
+          echo "ANDROID_SDK_ROOT=/usr/local/lib/android/sdk" >> $GITHUB_ENV
+          yes | /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
+
+      - name: Native build tools
+        run: /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --install "ndk;28.2.13676358" "cmake;3.22.1" >/dev/null
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/muse-gadget-native
+          key: native-sources-${{ hashFiles('scripts/build_native.py') }}
+
+      - uses: gradle/actions/setup-gradle@v3
+
+      - name: Decode release keystore
+        env:
+          MUSE_RELEASE_STORE_B64: ${{ secrets.MUSE_RELEASE_STORE_B64 }}
+          MUSE_RELEASE_STORE_PASSWORD: ${{ secrets.MUSE_RELEASE_STORE_PASSWORD }}
+          MUSE_RELEASE_KEY_ALIAS: ${{ secrets.MUSE_RELEASE_KEY_ALIAS }}
+        run: |
+          test -n "$MUSE_RELEASE_STORE_B64"
+          printf '%s' "$MUSE_RELEASE_STORE_B64" | base64 -d > "$RUNNER_TEMP/release.p12"
+          chmod 600 "$RUNNER_TEMP/release.p12"
+          keytool -list -keystore "$RUNNER_TEMP/release.p12" -storetype PKCS12 -alias "$MUSE_RELEASE_KEY_ALIAS" -storepass:env MUSE_RELEASE_STORE_PASSWORD >/dev/null
+
+      - name: Build signed modern release APK and lint
+        env:
+          MUSE_RELEASE_STORE: ${{ runner.temp }}/release.p12
+          MUSE_RELEASE_STORE_PASSWORD: ${{ secrets.MUSE_RELEASE_STORE_PASSWORD }}
+          MUSE_RELEASE_KEY_ALIAS: ${{ secrets.MUSE_RELEASE_KEY_ALIAS }}
+          MUSE_RELEASE_KEY_PASSWORD: ${{ secrets.MUSE_RELEASE_KEY_PASSWORD }}
+        run: ./gradlew -PmodernRuntime=true :app:assembleRelease :app:lintDebug --no-daemon
+
+      - name: Verify signed APK and 16 KB alignment
+        run: |
+          APK="app/build/outputs/apk/release/app-release.apk"
+          test -f "$APK"
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
+          "$APKSIGNER" verify --print-certs "$APK"
+          python3 scripts/check_apk.py "$APK" --require-16k --require-libs libmuse_wakeword.so,libopus.so
+
+      - name: Package release APK and checksum
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/muse-gadget-modern-release.apk
+          cd dist
+          sha256sum muse-gadget-modern-release.apk > SHA256SUMS
+
+      - name: Clean up keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.p12"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muse-gadget-modern-release
+          path: |
+            dist/muse-gadget-modern-release.apk
+            dist/SHA256SUMS
+          retention-days: 14
+          if-no-files-found: error
