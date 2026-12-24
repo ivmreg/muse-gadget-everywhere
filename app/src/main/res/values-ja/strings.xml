@@ -64,6 +64,7 @@
     <string name="settings_calls">音声通話</string>
     <string name="settings_calls_help">全二重にすると、Muse が話している最中でもこちらの声を聞き取れます。ヘッドホンを使用してください。使用しないと、Muse が自分の声を拾うことがあります。</string>
     <string name="call_full_duplex">全二重（ヘッドホンを使用）</string>
+    <string name="call_overlay">通話中にフローティング状態ピルを表示</string>
     <string name="notif_connected">Muse に接続済み</string>
 
     <!-- Hey Muse -->

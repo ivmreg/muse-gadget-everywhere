@@ -104,6 +104,7 @@
     <string name="settings_calls">Voice calls</string>
     <string name="settings_calls_help">Full duplex lets Muse hear you while it speaks. Use headphones, or Muse may hear itself.</string>
     <string name="call_full_duplex">Full duplex (use headphones)</string>
+    <string name="call_overlay">Show floating status pill during calls</string>
     <!-- GadgetService notification: connected. -->
     <string name="notif_connected">Connected to your Muse</string>
     <!-- Hey Muse: the switch, its notification, the sign on a TV and the notice after it stopped. -->

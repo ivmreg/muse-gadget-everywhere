@@ -174,6 +174,7 @@ class GadgetService : Service() {
         if (wakeSign != WakeWord.Sign.OFF) micRefused = false
         foreground()
         if (!destroyed && runner?.isAlive != true) bridge = DeviceBridge(this)
+        if (!destroyed) CallOverlay.attach(this)
         if (!destroyed) WakeWord.serviceStarted()
     }
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -310,6 +311,7 @@ class GadgetService : Service() {
     private fun button(label: Int, intent: PendingIntent): Notification.Action =
         Notification.Action.Builder(android.graphics.drawable.Icon.createWithResource(this, android.R.drawable.ic_menu_close_clear_cancel), getString(label), intent).build()
     override fun onDestroy() {
+        CallOverlay.detach(this)
         CallSession.hangUp("service_stopped")
         IncomingCall.makeWay()
         WakeWord.serviceStopped(failed = destroyed || state == "error")

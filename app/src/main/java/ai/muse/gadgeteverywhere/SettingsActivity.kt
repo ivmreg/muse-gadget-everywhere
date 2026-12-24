@@ -132,6 +132,7 @@ class SettingsActivity : Activity() {
         toggle("developer", R.string.developer_mode)
         section(R.string.settings_calls, R.string.settings_calls_help)
         toggle("call_full_duplex", R.string.call_full_duplex)
+        toggle(CallOverlay.SETTING, R.string.call_overlay)
         toggle(IncomingCall.BLOCKED, R.string.incoming_block)
         wakeSection = section(R.string.settings_wake, R.string.settings_wake_help).apply { tag = "wake_section" }
         wakePanel = group
