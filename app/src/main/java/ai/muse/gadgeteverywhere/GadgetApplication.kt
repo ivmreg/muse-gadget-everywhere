@@ -21,11 +21,13 @@ class GadgetApplication : Application(), Application.ActivityLifecycleCallbacks 
     }
     override fun onActivityResumed(activity: Activity) {
         visibleActivity = WeakReference(activity)
+        CallOverlay.refresh(this)
         WakeWord.screenResumed(activity)
         BluetoothName.giveBack()   // without the permission it could not go back before
     }
     override fun onActivityPaused(activity: Activity) {
         if (visibleActivity.get() === activity) visibleActivity.clear()
+        CallOverlay.refresh(this)
         WakeWord.screenPaused(activity)
     }
     override fun onActivityCreated(activity: Activity, state: Bundle?) {}

@@ -68,6 +68,7 @@
     <string name="settings_calls">語音通話</string>
     <string name="settings_calls_help">全雙工可讓 Muse 在說話時也聽得到你。請使用耳機，否則 Muse 可能會聽到自己的聲音。</string>
     <string name="call_full_duplex">全雙工（請使用耳機）</string>
+    <string name="call_overlay">通話期間顯示浮動狀態膠囊</string>
     <string name="notif_connected">已連線到你的 Muse</string>
 
     <!-- Hey Muse -->
