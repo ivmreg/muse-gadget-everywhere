@@ -61,6 +61,10 @@
     <!-- GadgetService notification; voice calls -->
     <string name="notif_channel">Muse Gadget Everywhere</string>
     <string name="notif_in_call">正在與 Muse 通話</string>
+    <string name="settings_display">顯示卡片</string>
+    <string name="settings_display_help">在其他應用程式上層的角落以精簡浮動卡片顯示 Muse 卡片（需要「顯示在其他應用程式上層」權限），並可選擇自動隱藏未附帶逾時的卡片。</string>
+    <string name="card_overlay">以角落浮動覆蓋層顯示卡片</string>
+    <string name="card_default_ttl">N 秒後自動隱藏卡片（選填，0 表示停用）</string>
     <string name="settings_calls">語音通話</string>
     <string name="settings_calls_help">全雙工可讓 Muse 在說話時也聽得到你。請使用耳機，否則 Muse 可能會聽到自己的聲音。</string>
     <string name="call_full_duplex">全雙工（請使用耳機）</string>
@@ -121,6 +125,7 @@
     <!-- SettingsActivity: saving -->
     <string name="save_settings">儲存設定</string>
     <string name="invalid_port">通訊埠必須介於 1 到 65535 之間。</string>
+    <string name="invalid_card_ttl">自動隱藏時間必須介於 0 到 86400 秒之間。</string>
     <string name="settings_saved">已儲存。重新啟動服務即可套用設定。</string>
     <string name="settings_saved_unchanged">已儲存。</string>
 
@@ -132,6 +137,7 @@
     <string name="service_stopped">服務已停止</string>
     <string name="service_connecting">正在連線到 Muse…</string>
     <string name="close_screen">關閉</string>
+    <string name="expand_screen">展開</string>
 
     <!-- VoiceActivity -->
     <string name="voice_title">對裝置說話</string>

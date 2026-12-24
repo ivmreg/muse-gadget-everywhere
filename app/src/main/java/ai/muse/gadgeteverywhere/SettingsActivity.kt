@@ -86,7 +86,7 @@ class SettingsActivity : Activity() {
         fun field(key: String, label: Int, secret: Boolean = false) {
             val labelView = Ui.bodyText(this, 14f).apply { text = getString(label); setPadding(0, 20, 0, 0) }
             group.addView(labelView)
-            val type = if (key == "mqtt_port") InputType.TYPE_CLASS_NUMBER
+            val type = if (key == "mqtt_port" || key == CardOverlay.DEFAULT_TTL_SETTING) InputType.TYPE_CLASS_NUMBER
                 else InputType.TYPE_CLASS_TEXT or if (secret) InputType.TYPE_TEXT_VARIATION_PASSWORD else InputType.TYPE_TEXT_VARIATION_URI
             val edit = Ui.field(this, getString(label), type = type).apply {
                 id = android.view.View.generateViewId()
@@ -130,6 +130,9 @@ class SettingsActivity : Activity() {
         toggle("notify_muse", R.string.notify_muse)
         toggle(LastCard.OFF, R.string.standby_no_card)
         toggle("developer", R.string.developer_mode)
+        section(R.string.settings_display, R.string.settings_display_help)
+        toggle(CardOverlay.SETTING, R.string.card_overlay)
+        field(CardOverlay.DEFAULT_TTL_SETTING, R.string.card_default_ttl)
         section(R.string.settings_calls, R.string.settings_calls_help)
         toggle("call_full_duplex", R.string.call_full_duplex)
         toggle(IncomingCall.BLOCKED, R.string.incoming_block)
@@ -175,8 +178,11 @@ class SettingsActivity : Activity() {
                     val stored = AppSettings.read(this@SettingsActivity)
                     for (key in listOf(WakeWord.SWITCH, WakeWord.SENSITIVITY)) stored.opt(key)?.let { result.put(key, it) }
                     val port = result.optString("mqtt_port")
+                    val cardTtl = result.optString(CardOverlay.DEFAULT_TTL_SETTING)
                     if (port.isNotEmpty() && (port.toIntOrNull() ?: 0) !in 1..65535) {
                         Toast.makeText(this@SettingsActivity, R.string.invalid_port, Toast.LENGTH_LONG).show()
+                    } else if (cardTtl.isNotEmpty() && (cardTtl.toIntOrNull() ?: -1) !in 0..86400) {
+                        Toast.makeText(this@SettingsActivity, R.string.invalid_card_ttl, Toast.LENGTH_LONG).show()
                     } else {
                         // Nothing to apply, then: the service goes on, and with it Hey Muse, whose switch above works without Save.
                         val unchanged = AppSettings.same(result, stored)

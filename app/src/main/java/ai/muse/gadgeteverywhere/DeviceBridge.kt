@@ -127,7 +127,16 @@ class DeviceBridge(context: Context) {
         val shown = CallActivity.offerCard(card)
         if (!shown && CallSession.isActive()) return
         hold(null)
-        if (!shown) try { open(DisplayActivity::class.java, card) } catch (_: IllegalArgumentException) { screen = JSONObject().put("state", "hidden") }
+        if (!shown) try { presentCard(card) } catch (_: IllegalArgumentException) { screen = JSONObject().put("state", "hidden") }
+    }
+
+    private fun presentCard(request: JSONObject) {
+        val useOverlay = AppSettings.read(app).optBoolean(CardOverlay.SETTING, false) &&
+            !Hardware.isTv(app) && Settings.canDrawOverlays(app)
+        if (useOverlay && CardOverlay.show(app, request) {
+                open(DisplayActivity::class.java, JSONObject(request.toString()).put("expanded", true))
+            }) return
+        open(DisplayActivity::class.java, request)
     }
 
     fun canPresent(): Boolean = GadgetApplication.visibleActivity.get() != null || Settings.canDrawOverlays(app)
@@ -206,7 +215,7 @@ class DeviceBridge(context: Context) {
                 require(canPresent()) { "Open the app or grant overlay access to show this screen" }
                 hold(request)
                 screen = JSONObject().put("state", "waiting").put("job_id", request.getString("job_id"))
-            } else if (!CallActivity.offerCard(request)) open(DisplayActivity::class.java, request)
+            } else if (!CallActivity.offerCard(request)) presentCard(request)
             LastCard.keep(request)
             JSONObject().put("state", if (waits) "waiting" else "requested").put("job_id", request.getString("job_id"))
         }
