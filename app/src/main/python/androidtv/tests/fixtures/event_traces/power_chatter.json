@@ -1,0 +1,148 @@
+[
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.0,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.1,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.2,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.3,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.4,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.5,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.6,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.7,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.8,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 43.9,
+   "plugged": true
+  }
+ },
+ {
+  "type": "alarm.missed",
+  "data": {
+   "label": "synthetic"
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.0,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.1,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.2,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.3,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.4,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.5,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.6,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.7,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.8,
+   "plugged": true
+  }
+ },
+ {
+  "type": "power.changed",
+  "data": {
+   "percent": 44.9,
+   "plugged": true
+  }
+ }
+]

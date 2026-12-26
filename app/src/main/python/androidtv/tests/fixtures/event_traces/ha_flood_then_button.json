@@ -1,0 +1,2109 @@
+[
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_0",
+   "state": "0"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_1",
+   "state": "1"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_2",
+   "state": "2"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_3",
+   "state": "3"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_4",
+   "state": "4"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_5",
+   "state": "5"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_6",
+   "state": "6"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_7",
+   "state": "7"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_8",
+   "state": "8"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_9",
+   "state": "9"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_10",
+   "state": "10"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_11",
+   "state": "11"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_12",
+   "state": "12"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_13",
+   "state": "13"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_14",
+   "state": "14"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_15",
+   "state": "15"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_16",
+   "state": "16"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_17",
+   "state": "17"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_18",
+   "state": "18"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_19",
+   "state": "19"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_20",
+   "state": "20"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_21",
+   "state": "21"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_22",
+   "state": "22"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_23",
+   "state": "23"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_24",
+   "state": "24"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_25",
+   "state": "25"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_26",
+   "state": "26"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_27",
+   "state": "27"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_28",
+   "state": "28"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_29",
+   "state": "29"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_30",
+   "state": "30"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_31",
+   "state": "31"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_32",
+   "state": "32"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_33",
+   "state": "33"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_34",
+   "state": "34"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_35",
+   "state": "35"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_36",
+   "state": "36"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_37",
+   "state": "37"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_38",
+   "state": "38"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_39",
+   "state": "39"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_40",
+   "state": "40"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_41",
+   "state": "41"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_42",
+   "state": "42"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_43",
+   "state": "43"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_44",
+   "state": "44"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_45",
+   "state": "45"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_46",
+   "state": "46"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_47",
+   "state": "47"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_48",
+   "state": "48"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_49",
+   "state": "49"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_50",
+   "state": "50"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_51",
+   "state": "51"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_52",
+   "state": "52"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_53",
+   "state": "53"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_54",
+   "state": "54"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_55",
+   "state": "55"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_56",
+   "state": "56"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_57",
+   "state": "57"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_58",
+   "state": "58"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_59",
+   "state": "59"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_60",
+   "state": "60"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_61",
+   "state": "61"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_62",
+   "state": "62"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_63",
+   "state": "63"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_64",
+   "state": "64"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_65",
+   "state": "65"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_66",
+   "state": "66"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_67",
+   "state": "67"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_68",
+   "state": "68"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_69",
+   "state": "69"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_70",
+   "state": "70"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_71",
+   "state": "71"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_72",
+   "state": "72"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_73",
+   "state": "73"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_74",
+   "state": "74"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_75",
+   "state": "75"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_76",
+   "state": "76"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_77",
+   "state": "77"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_78",
+   "state": "78"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_79",
+   "state": "79"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_80",
+   "state": "80"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_81",
+   "state": "81"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_82",
+   "state": "82"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_83",
+   "state": "83"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_84",
+   "state": "84"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_85",
+   "state": "85"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_86",
+   "state": "86"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_87",
+   "state": "87"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_88",
+   "state": "88"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_89",
+   "state": "89"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_90",
+   "state": "90"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_91",
+   "state": "91"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_92",
+   "state": "92"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_93",
+   "state": "93"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_94",
+   "state": "94"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_95",
+   "state": "95"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_96",
+   "state": "96"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_97",
+   "state": "97"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_98",
+   "state": "98"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_99",
+   "state": "99"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_100",
+   "state": "100"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_101",
+   "state": "101"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_102",
+   "state": "102"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_103",
+   "state": "103"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_104",
+   "state": "104"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_105",
+   "state": "105"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_106",
+   "state": "106"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_107",
+   "state": "107"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_108",
+   "state": "108"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_109",
+   "state": "109"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_110",
+   "state": "110"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_111",
+   "state": "111"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_112",
+   "state": "112"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_113",
+   "state": "113"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_114",
+   "state": "114"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_115",
+   "state": "115"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_116",
+   "state": "116"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_117",
+   "state": "117"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_118",
+   "state": "118"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_119",
+   "state": "119"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_120",
+   "state": "120"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_121",
+   "state": "121"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_122",
+   "state": "122"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_123",
+   "state": "123"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_124",
+   "state": "124"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_125",
+   "state": "125"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_126",
+   "state": "126"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_127",
+   "state": "127"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_128",
+   "state": "128"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_129",
+   "state": "129"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_130",
+   "state": "130"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_131",
+   "state": "131"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_132",
+   "state": "132"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_133",
+   "state": "133"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_134",
+   "state": "134"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_135",
+   "state": "135"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_136",
+   "state": "136"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_137",
+   "state": "137"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_138",
+   "state": "138"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_139",
+   "state": "139"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_140",
+   "state": "140"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_141",
+   "state": "141"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_142",
+   "state": "142"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_143",
+   "state": "143"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_144",
+   "state": "144"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_145",
+   "state": "145"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_146",
+   "state": "146"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_147",
+   "state": "147"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_148",
+   "state": "148"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_149",
+   "state": "149"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_150",
+   "state": "150"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_151",
+   "state": "151"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_152",
+   "state": "152"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_153",
+   "state": "153"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_154",
+   "state": "154"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_155",
+   "state": "155"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_156",
+   "state": "156"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_157",
+   "state": "157"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_158",
+   "state": "158"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_159",
+   "state": "159"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_160",
+   "state": "160"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_161",
+   "state": "161"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_162",
+   "state": "162"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_163",
+   "state": "163"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_164",
+   "state": "164"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_165",
+   "state": "165"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_166",
+   "state": "166"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_167",
+   "state": "167"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_168",
+   "state": "168"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_169",
+   "state": "169"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_170",
+   "state": "170"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_171",
+   "state": "171"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_172",
+   "state": "172"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_173",
+   "state": "173"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_174",
+   "state": "174"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_175",
+   "state": "175"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_176",
+   "state": "176"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_177",
+   "state": "177"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_178",
+   "state": "178"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_179",
+   "state": "179"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_180",
+   "state": "180"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_181",
+   "state": "181"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_182",
+   "state": "182"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_183",
+   "state": "183"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_184",
+   "state": "184"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_185",
+   "state": "185"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_186",
+   "state": "186"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_187",
+   "state": "187"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_188",
+   "state": "188"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_189",
+   "state": "189"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_190",
+   "state": "190"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_191",
+   "state": "191"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_192",
+   "state": "192"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_193",
+   "state": "193"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_194",
+   "state": "194"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_195",
+   "state": "195"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_196",
+   "state": "196"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_197",
+   "state": "197"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_198",
+   "state": "198"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_199",
+   "state": "199"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_200",
+   "state": "200"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_201",
+   "state": "201"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_202",
+   "state": "202"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_203",
+   "state": "203"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_204",
+   "state": "204"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_205",
+   "state": "205"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_206",
+   "state": "206"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_207",
+   "state": "207"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_208",
+   "state": "208"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_209",
+   "state": "209"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_210",
+   "state": "210"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_211",
+   "state": "211"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_212",
+   "state": "212"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_213",
+   "state": "213"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_214",
+   "state": "214"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_215",
+   "state": "215"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_216",
+   "state": "216"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_217",
+   "state": "217"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_218",
+   "state": "218"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_219",
+   "state": "219"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_220",
+   "state": "220"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_221",
+   "state": "221"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_222",
+   "state": "222"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_223",
+   "state": "223"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_224",
+   "state": "224"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_225",
+   "state": "225"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_226",
+   "state": "226"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_227",
+   "state": "227"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_228",
+   "state": "228"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_229",
+   "state": "229"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_230",
+   "state": "230"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_231",
+   "state": "231"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_232",
+   "state": "232"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_233",
+   "state": "233"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_234",
+   "state": "234"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_235",
+   "state": "235"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_236",
+   "state": "236"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_237",
+   "state": "237"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_238",
+   "state": "238"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_239",
+   "state": "239"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_240",
+   "state": "240"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_241",
+   "state": "241"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_242",
+   "state": "242"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_243",
+   "state": "243"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_244",
+   "state": "244"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_245",
+   "state": "245"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_246",
+   "state": "246"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_247",
+   "state": "247"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_248",
+   "state": "248"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_249",
+   "state": "249"
+  }
+ },
+ {
+  "type": "screen.action",
+  "data": {
+   "button": "clear",
+   "card": "synthetic"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_250",
+   "state": "250"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_251",
+   "state": "251"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_252",
+   "state": "252"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_253",
+   "state": "253"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_254",
+   "state": "254"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_255",
+   "state": "255"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_256",
+   "state": "256"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_257",
+   "state": "257"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_258",
+   "state": "258"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_259",
+   "state": "259"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_260",
+   "state": "260"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_261",
+   "state": "261"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_262",
+   "state": "262"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_263",
+   "state": "263"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_264",
+   "state": "264"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_265",
+   "state": "265"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_266",
+   "state": "266"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_267",
+   "state": "267"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_268",
+   "state": "268"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_269",
+   "state": "269"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_270",
+   "state": "270"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_271",
+   "state": "271"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_272",
+   "state": "272"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_273",
+   "state": "273"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_274",
+   "state": "274"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_275",
+   "state": "275"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_276",
+   "state": "276"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_277",
+   "state": "277"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_278",
+   "state": "278"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_279",
+   "state": "279"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_280",
+   "state": "280"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_281",
+   "state": "281"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_282",
+   "state": "282"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_283",
+   "state": "283"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_284",
+   "state": "284"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_285",
+   "state": "285"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_286",
+   "state": "286"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_287",
+   "state": "287"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_288",
+   "state": "288"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_289",
+   "state": "289"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_290",
+   "state": "290"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_291",
+   "state": "291"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_292",
+   "state": "292"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_293",
+   "state": "293"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_294",
+   "state": "294"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_295",
+   "state": "295"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_296",
+   "state": "296"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_297",
+   "state": "297"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_298",
+   "state": "298"
+  }
+ },
+ {
+  "type": "home.state",
+  "data": {
+   "entity_id": "sensor.synthetic_299",
+   "state": "299"
+  }
+ }
+]

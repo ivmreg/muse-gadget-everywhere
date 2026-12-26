@@ -28,6 +28,11 @@ TOLD = frozenset({"home.state", "mqtt.message", "battery.low", "power.changed", 
 # a chat send waits at most 120 seconds for Muse's answer.
 RECONNECT_DEFER_S = 130
 
+# Forwarded power.changed is coalesced: at most one per this window unless
+# the plug state flips or the charge crosses a 10-point boundary. Local
+# events and scenes still see every change.
+POWER_COALESCE_S = 300
+
 
 class Runtime:
     def __init__(self, executor, native=None, store=None):
@@ -51,6 +56,7 @@ class Runtime:
         self._event_inputs = []
         self._event_lock = threading.Lock()
         self._last_event = {}
+        self._last_power_forward = None  # (monotonic, plugged, percent bucket)
         self._lifecycle = threading.Condition()
         self._active_commands = 0
         self._closing = False
@@ -193,7 +199,18 @@ class Runtime:
                 self._last_event.clear()
             self._last_event[key] = now
             requested = notify if notify is not None else kind in TOLD
-            event = self.store.emit(kind, data, requested and not (data or {}).get("retained", False) and self.settings().get("notify_muse", False), ttl_s)
+            forward = requested and not (data or {}).get("retained", False) and self.settings().get("notify_muse", False)
+            if forward and kind == "power.changed":
+                percent = (data or {}).get("percent")
+                bucket = int(percent // 10) if isinstance(percent, (int, float)) else None
+                plugged = (data or {}).get("plugged")
+                last = self._last_power_forward
+                if (last is not None and self._now() - last[0] < POWER_COALESCE_S
+                        and plugged == last[1] and bucket == last[2]):
+                    forward = False  # recorded locally; not forwarded again yet
+                else:
+                    self._last_power_forward = (self._now(), plugged, bucket)
+            event = self.store.emit(kind, data, forward, ttl_s)
             if len(self._event_inputs) < 100:
                 self._event_inputs.append(event)
             return event

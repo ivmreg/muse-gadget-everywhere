@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- A card button, alarm or call outcome is no longer buried or evicted by a
+  flood of Home Assistant or MQTT telemetry: interactive events are kept
+  ahead of telemetry in the 200-event store and delivered first. Forwarded
+  `home.state` is latest-wins per entity and forwarded `power.changed` is
+  coalesced to at most one per five minutes unless the plug state flips or
+  the charge crosses a 10-point boundary. Local events and scenes still see
+  every change.
+
 ## 0.6.0-beta.1 — 2026-12-23
 
 **Pre-release. [0.5.0](https://github.com/hypery11/muse-gadget-everywhere/releases/tag/v0.5.0) stays the recommended download.**

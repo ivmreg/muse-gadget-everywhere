@@ -12,6 +12,28 @@ SAFE_ACTIONS = frozenset({"screen.show", "screen.clear", "media.play", "media.co
                           "speech.stop", "home.call", "mqtt.publish"})
 DAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 LATE_S = 600   # a rule whose time passed while the app was not running still runs this much later, and not after that
+MAX_EVENTS = 200
+
+# Interactive events are a person waiting on an answer (a card button, an
+# alarm or call outcome); telemetry is a machine reporting state. They share
+# one bounded store, so retention and delivery treat them differently: a
+# telemetry flood must not evict or bury a queued interactive event.
+INTERACTIVE_TYPES = frozenset({"screen.action", "battery.low"})
+INTERACTIVE_PREFIXES = ("alarm.", "call.")
+TELEMETRY_TYPES = frozenset({"home.state", "mqtt.message", "power.changed", "media.ended"})
+
+
+def event_class(kind, delivery=None):
+    """'interactive' or 'telemetry', derived from the type alone.
+
+    Unknown/custom types are interactive only when queued for Muse (the
+    caller explicitly asked to notify); local unknowns are telemetry.
+    """
+    if kind in INTERACTIVE_TYPES or kind.startswith(INTERACTIVE_PREFIXES):
+        return "interactive"
+    if kind in TELEMETRY_TYPES:
+        return "telemetry"
+    return "interactive" if delivery == "queued" else "telemetry"
 
 
 def _last_time(at, days, now):
@@ -63,19 +85,45 @@ class EventStore:
         if not 1 <= ttl_s <= 86400:
             raise ValueError("ttl_s must be 1..86400")
         now, ident = self.clock(), str(uuid.uuid4())
+        delivery = "queued" if notify else "local"
         with self.lock, self.db:
+            if notify and kind == "home.state" and (data or {}).get("entity_id"):
+                # Latest state wins in the cloud queue: an undelivered queued
+                # state for this entity is updated, not queued again. Local
+                # events and scenes still see every change (Runtime.emit).
+                for row in self.db.execute(
+                        "SELECT id,data FROM events WHERE type='home.state' AND delivery='queued'"):
+                    if json.loads(row["data"]).get("entity_id") == data["entity_id"]:
+                        self.db.execute("UPDATE events SET data=?,created=?,expires=? WHERE id=?",
+                                        (json.dumps(data), now, now + ttl_s, row["id"]))
+                        return {"id": row["id"], "type": kind, "data": data,
+                                "delivery": delivery, "coalesced": True}
             self.db.execute("INSERT INTO events(id,type,data,created,expires,delivery) VALUES (?,?,?,?,?,?)",
-                            (ident, kind, json.dumps(data or {}), now, now + ttl_s,
-                             "queued" if notify else "local"))
-            self.db.execute("DELETE FROM events WHERE id NOT IN (SELECT id FROM events ORDER BY created DESC,rowid DESC LIMIT 200)")
-        return {"id": ident, "type": kind, "data": data or {}, "delivery": "queued" if notify else "local"}
+                            (ident, kind, json.dumps(data or {}), now, now + ttl_s, delivery))
+            self._evict()
+        return {"id": ident, "type": kind, "data": data or {}, "delivery": delivery}
+
+    def _evict(self):
+        """Keep MAX_EVENTS rows, evicting telemetry before interactive and
+        settled rows before queued ones, oldest first within each rank.
+        A flood of interactive events still evicts the oldest interactive."""
+        rows = self.db.execute("SELECT id,type,delivery,created,rowid FROM events").fetchall()
+        excess = len(rows) - MAX_EVENTS
+        if excess <= 0:
+            return
+        def rank(row):
+            telemetry = event_class(row["type"], row["delivery"]) == "telemetry"
+            return (0 if telemetry else 2) + (1 if row["delivery"] == "queued" else 0)
+        for row in sorted(rows, key=lambda r: (rank(r), r["created"], r["rowid"]))[:excess]:
+            self.db.execute("DELETE FROM events WHERE id=?", (row["id"],))
 
     def recent(self):
         with self.lock:
             rows = self.db.execute("SELECT * FROM events ORDER BY created DESC,rowid DESC LIMIT 50").fetchall()
             result, size = [], 0
             for row in rows:
-                item = {**dict(row), "data": json.loads(row["data"])}
+                item = {**dict(row), "data": json.loads(row["data"]),
+                        "class": event_class(row["type"], row["delivery"])}
                 cost = len(json.dumps(item).encode())
                 if size + cost > 96 * 1024:
                     break
@@ -87,8 +135,13 @@ class EventStore:
         with self.lock, self.db:
             now = self.clock()
             self.db.execute("UPDATE events SET delivery='expired' WHERE delivery='queued' AND expires<=?", (now,))
-            row = self.db.execute("SELECT * FROM events WHERE delivery='queued' AND next_try<=? ORDER BY created LIMIT 1", (now,)).fetchone()
-            return dict(row) if row else None
+            rows = self.db.execute(
+                "SELECT * FROM events WHERE delivery='queued' AND next_try<=? ORDER BY created,rowid",
+                (now,)).fetchall()
+            for row in rows:  # oldest queued interactive first, FIFO within class
+                if event_class(row["type"], row["delivery"]) == "interactive":
+                    return dict(row)
+            return dict(rows[0]) if rows else None
 
     def delivered(self, ident, ok, error=None):
         with self.lock, self.db:
