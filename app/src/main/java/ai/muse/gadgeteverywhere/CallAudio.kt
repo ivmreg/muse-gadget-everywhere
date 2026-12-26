@@ -110,8 +110,9 @@ class MicCapture(
 
 /**
  * Bounded 24 kHz capture and playback for a live call; the counterpart of upstream's LiveAudio.
- * Capture keeps the newest 8 frames (320 ms). Playback queues at most 8 frames (15360 bytes) for the
- * playback thread, on top of the few frames the speaker buffer holds. One thread each; every method is safe to call from any thread and none
+ * Capture keeps the newest 8 frames (320 ms). Playback holds at most [playbackCapacity] pending bytes
+ * across the speaker buffer and playback queue (at least 8 frames / 15360 bytes, or the speaker buffer
+ * plus 2 frames). One thread each; every method is safe to call from any thread and none
  * of them throw after [close].
  *
  * The speaker starts once its buffer is full, which keeps an answer from stuttering while its sound still arrives. A sound
@@ -319,8 +320,9 @@ class CallAudio(
 
     /**
      * Queue 1 to 1920 bytes (even) for playback. Returns the bytes still waiting to be heard (queued
-     * plus written to the speaker but not yet played), or -1 when the queue would exceed 8 frames, the
-     * call is no longer active or, for Hey Muse, no call is going on.
+     * plus written to the speaker but not yet played), or -1 when total pending playback would exceed
+     * [playbackCapacity] (at least 8 frames, or the speaker buffer plus 2 frames), the call is no longer
+     * active or, for Hey Muse, no call is going on.
      */
     fun write(pcm: ByteArray): Int {
         synchronized(lock) {
@@ -329,7 +331,7 @@ class CallAudio(
                 throw IllegalArgumentException("playback needs 1 to 960 PCM16 samples")
             }
             val pending = pendingLocked()
-            if (queuedBytes + pcm.size > maxQueueLocked()) return -1
+            if (pending + pcm.size > maxQueueLocked()) return -1
             queue.addLast(pcm.copyOf())
             queuedBytes += pcm.size
             lock.notifyAll()

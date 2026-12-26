@@ -149,8 +149,10 @@ class AndroidAudio:
         return int(self._bridge.queuedCaptureBytes())
 
     @property
-    def queue_bytes(self) -> int:
+    def queue_bytes(self) -> int | None:
         """Playback bytes VoiceCall may keep in flight (speaker buffer plus queue), as LiveAudio declares."""
+        if getattr(self._bridge, "pendingPlayback", None) is None:
+            return None
         cap = getattr(self._bridge, "playbackCapacity", None)
         return int(cap()) if cap is not None else 8 * FRAME_BYTES
 
@@ -194,7 +196,9 @@ class AndroidAudio:
 
     def _stopped(self, message: str) -> AudioStopped:
         # CallAudio says why it stopped; while it still runs, only the speaker can be the reason.
-        speaker = self._bridge.getStopReason() in (None, "focus_lost", "playback_failed")
+        stop_reason = getattr(self._bridge, "getStopReason", None)
+        reason = stop_reason() if stop_reason is not None else None
+        speaker = reason in (None, "focus_lost", "playback_failed")
         return AudioStopped(message, CALL_AUDIO_STOPPED if speaker else MIC_STOPPED)
 
     def flush(self) -> int:

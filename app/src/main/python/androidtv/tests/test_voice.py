@@ -876,3 +876,109 @@ def test_upstream_play_keeps_android_speaker_fed_without_underruns(monkeypatch):
 
     assert speaker.written == 50 * len(FRAME)
     assert speaker.underruns == 0
+
+
+def test_android_audio_falls_back_when_bridge_lacks_pending_playback(monkeypatch):
+    """A bridge wrapper without pendingPlayback() disables room-aware playback instead of failing with AttributeError."""
+    from musegadget import voice_call
+    from musegadget.voice_call import VoiceCall
+
+    class MinimalBridge:
+        def __init__(self):
+            self.written = []
+
+        def isActive(self):  # noqa: N802
+            return True
+
+        def write(self, pcm):
+            self.written.append(pcm)
+            return len(pcm)
+
+        def flush(self):
+            return 0
+
+    clock = _Clock()
+    monkeypatch.setattr(voice_call, "time", clock)
+    loop = _VirtualLoop(clock)
+    bridge = MinimalBridge()
+    audio = voice.AndroidAudio(bridge)
+    assert audio.queue_bytes is None
+
+    async def run():
+        call = VoiceCall(object(), **voice.call_arguments(VoiceCall, NODE_ID))
+        call._output = audio
+        assert call._output_room() is None
+        for _ in range(3):
+            call._queue_pcm(b"\x01\x10" * 960, "resp-1")
+        player = asyncio.create_task(call._play())
+        await asyncio.sleep(0.20)
+        player.cancel()
+        await asyncio.gather(player, return_exceptions=True)
+
+    try:
+        loop.run_until_complete(run())
+        loop.run_until_complete(loop.shutdown_asyncgens())
+    finally:
+        loop.close()
+
+    assert len(bridge.written) == 3
+
+
+def test_upstream_play_stops_when_speaker_stalls_at_capacity(monkeypatch):
+    """Once a stalled speaker stays full past the stall window, write() refuses over-capacity audio and ends playback."""
+    from musegadget import voice_call
+    from musegadget.voice_call import VoiceCall
+
+    class StalledSpeaker:
+        capacity = 8 * len(FRAME)
+
+        def __init__(self):
+            self.pending = 0
+
+        def isActive(self):  # noqa: N802
+            return True
+
+        def isSpeaking(self):  # noqa: N802
+            return True
+
+        def getStopReason(self):  # noqa: N802
+            return None
+
+        def playbackCapacity(self):  # noqa: N802
+            return self.capacity
+
+        def pendingPlayback(self):  # noqa: N802
+            return self.pending
+
+        def write(self, pcm):
+            if self.pending + len(pcm) > self.capacity:
+                return -1
+            self.pending += len(pcm)
+            return self.pending
+
+        def flush(self):
+            dropped, self.pending = self.pending, 0
+            return dropped
+
+    clock = _Clock()
+    monkeypatch.setattr(voice_call, "time", clock)
+    loop = _VirtualLoop(clock)
+    speaker = StalledSpeaker()
+    audio = voice.AndroidAudio(speaker)
+
+    async def run():
+        call = VoiceCall(object(), **voice.call_arguments(VoiceCall, NODE_ID))
+        call._output = audio
+        for _ in range(10):
+            call._queue_pcm(b"\x01\x10" * 960, "resp-1")
+        await call._play()
+
+    try:
+        with pytest.raises(voice.AudioStopped) as exc:
+            loop.run_until_complete(run())
+        loop.run_until_complete(loop.shutdown_asyncgens())
+    finally:
+        loop.close()
+
+    assert exc.value.text == voice.CALL_AUDIO_STOPPED
+    assert speaker.pending == speaker.capacity
